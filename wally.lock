@@ -3,6 +3,11 @@
 registry = "test"
 
 [[package]]
+name = "elttob/fusion"
+version = "0.3.0"
+dependencies = []
+
+[[package]]
 name = "evaera/promise"
 version = "4.0.0"
 dependencies = []
@@ -20,7 +25,7 @@ dependencies = [["Signal", "sleitnick/signal@2.0.3"]]
 [[package]]
 name = "p4uju/lua"
 version = "0.1.0"
-dependencies = [["Networker", "leifstout/networker@0.3.1"], ["Promise", "evaera/promise@4.0.0"], ["ProfileService", "firebird702/profileservice@1.1.0"]]
+dependencies = [["Fusion", "elttob/fusion@0.3.0"], ["Networker", "leifstout/networker@0.3.1"], ["Promise", "evaera/promise@4.0.0"], ["ProfileService", "firebird702/profileservice@1.1.0"]]
 
 [[package]]
 name = "sleitnick/signal"
